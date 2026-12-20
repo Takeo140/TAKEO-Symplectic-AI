@@ -1,4 +1,4 @@
-# TAKEO New-Type AI — Seed 1
+# TAKEO Symplectic AI
 
 Symplectic Quantum-Complex Physical AI. A new seed started 2026-12-20,
 building on the Takeo140 repositories as base material:
@@ -39,7 +39,7 @@ weights and fine-tuned 4 epochs (SGD, detached rollout-consistency loss):
 
 | Model | Test RMSE | Rollout-10 RMSE |
 |---|---:|---:|
-| **New-Type AI seed 1 (ensemble)** | **0.000615** | **0.0428** |
+| **Symplectic AI seed 1 (ensemble)** | **0.000615** | **0.0428** |
 | TAKEO Unified Physical AI (ensemble) | 0.000664 | 0.0458 |
 | Cubic extrapolation | 0.007844 | — |
 | Quadratic extrapolation | 0.011298 | — |
