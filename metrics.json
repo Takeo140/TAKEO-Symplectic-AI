@@ -1,0 +1,62 @@
+{
+  "model": "TAKEO New-Type AI seed 1 (derivative-jet + quantum-discrete re-uploading + physical transformer + symplectic latent integrator + cubic residual, rollout-consistency loss)",
+  "parameters_per_member": 137822,
+  "members": 2,
+  "config": {
+    "d": 48,
+    "layers": 3,
+    "qlayers": 3,
+    "heads": 4
+  },
+  "train_trajectories": 1200,
+  "epochs": 4,
+  "stride": 3,
+  "rollout_weight": 0.3,
+  "test": "250 trajectories, seed 999, window 16, 36000 windows (same held-out set as TAKEO Unified Physical AI)",
+  "member_metrics": [
+    {
+      "seed": 0,
+      "val_rmse": 0.0005939057735468231,
+      "test_mse": 5.079707458308904e-07,
+      "test_rmse": 0.0007127206646582449,
+      "rollout10_rmse": 0.044628046452999115
+    },
+    {
+      "seed": 1,
+      "val_rmse": 0.0006597675345097777,
+      "test_mse": 6.094716785456613e-07,
+      "test_rmse": 0.0007806866711720274,
+      "rollout10_rmse": 0.055547937750816345
+    }
+  ],
+  "ensemble": {
+    "test_mse": 3.777088098660089e-07,
+    "test_rmse": 0.0006145801899394487,
+    "rollout10_rmse": 0.04283370077610016
+  },
+  "baselines": {
+    "persistence": {
+      "mse": 0.004433676600456238,
+      "rmse": 0.066585858862496
+    },
+    "linear_extrapolation": {
+      "mse": 0.00048640070599503815,
+      "rmse": 0.022054494009045824
+    },
+    "quadratic_extrapolation": {
+      "mse": 0.0001276537514058873,
+      "rmse": 0.011298395966060285
+    },
+    "cubic_extrapolation": {
+      "mse": 6.153353024274111e-05,
+      "rmse": 0.007844331089566598
+    }
+  },
+  "unified_baseline_rmse": 0.000664,
+  "warm_start": "../takeo-unified-ai/unified_weights.pt",
+  "unified_baseline_rollout10_rmse": 0.0458,
+  "device": "cpu",
+  "dtype": "float32",
+  "train_seconds": 2943.4,
+  "limits": "Synthetic systems only; no real-world or out-of-distribution validation; no comparison with large industrial physical AI."
+}
