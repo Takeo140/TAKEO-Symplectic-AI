@@ -68,3 +68,8 @@ python -m pytest tests -q
 ## License
 
 Apache-2.0. Author: Takeo Yamamoto.
+
+## Proof
+Machine-checked invariants of the arithmetic core are in [proof/](proof/README.md). Learning and accuracy are measured, not proved.
+
+
